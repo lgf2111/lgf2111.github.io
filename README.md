@@ -1,6 +1,6 @@
 # leeguanfeng.com
 
-My portfolio. One HTML page, with no CSS and no JavaScript.
+My portfolio.
 
 - `index.html` is the page and `404.html` is the not found page.
 - `files/` holds the videos, logos and resume.
